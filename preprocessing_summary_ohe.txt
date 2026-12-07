@@ -1,0 +1,29 @@
+
+PREPROCESSING SUMMARY REPORT - ONE-HOT ENCODING
+================================================
+
+Original Dataset:
+  - Shape: (9240, 37)
+  - Target variable: Converted
+
+Feature Processing:
+  - Numerical features: 5
+  - Binary categorical features: 9
+  - Multi-category features: 14
+  - Columns dropped (>50% missing): 1
+
+Encoding Strategy:
+  - Multi-category columns (>2 unique values): One-Hot Encoding
+  - Binary categorical columns: Label Encoding
+  - Numerical columns: StandardScaler
+
+Final Dataset:
+  - Total features: 194
+  - Training samples: 7392
+  - Test samples: 1848
+  - Train/Test split: 80/20 with stratification
+
+Data Quality:
+  - Missing values: 0
+  - Feature scaling: StandardScaler applied to numerical features
+  - Categorical encoding: Complete

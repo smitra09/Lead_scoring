@@ -1,0 +1,12 @@
+[client]
+showErrorDetails = true
+
+[logger]
+level = "error"
+
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false

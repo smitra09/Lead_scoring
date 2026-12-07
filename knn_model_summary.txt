@@ -1,0 +1,45 @@
+
+KNN MODEL SUMMARY REPORT
+========================
+
+Model Configuration:
+  - Algorithm: K-Nearest Neighbors (KNN)
+  - Optimal K Value: 15
+  - Distance Metric: Euclidean
+  - Feature Scaling: StandardScaler
+
+Training Configuration:
+  - Training Samples: 7392
+  - Test Samples: 1848
+  - Number of Features: 194
+  - Train/Test Split: 80/20
+
+Model Performance (Test Set):
+  - Accuracy:  0.8561
+  - Precision: 0.8562
+  - Recall:    0.7528
+  - F1-Score:  0.8012
+  - AUC-ROC:   0.9191
+
+Model Performance (Training Set):
+  - Accuracy:  0.8833
+  - Precision: 0.9007
+  - Recall:    0.7834
+  - F1-Score:  0.8380
+
+Confusion Matrix (Test Set):
+  True Negatives:  1046
+  False Positives: 90
+  False Negatives: 176
+  True Positives:  536
+
+Model Interpretation:
+  - Specificity (True Negative Rate): 0.9208
+  - Sensitivity (True Positive Rate): 0.7528
+
+Key Insights:
+  1. The model achieves 85.61% accuracy on unseen test data
+  2. The optimal K value (15) was determined through hyperparameter tuning
+  3. StandardScaler was used to normalize features (critical for KNN performance)
+  4. The model shows good generalization
+  5. AUC-ROC of 0.9191 indicates excellent discrimination ability
